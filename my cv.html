@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clement Omondi Otieno — Trade Finance Officer with 4+ years experience in Letters of Credit, SWIFT payments, AML/CFT compliance, and ISO 20022 migration. Based in Nairobi, Kenya.">
+  <meta name="author" content="Clement Omondi Otieno">
+  <meta property="og:title" content="Clement Omondi Otieno | Trade Finance Officer">
+  <meta property="og:description" content="Trade Finance professional specialising in LCs, Bank Guarantees, SWIFT, and AML/CFT compliance. Based in Nairobi, Kenya.">
+  <meta property="og:type" content="website">
+  <title>Clement Omondi Otieno | Trade Finance Officer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f1f38;
+      --navy2: #1a3258;
+      --gold: #c9a84c;
+      --gold-light: #f5ead4;
+      --cream: #faf8f4;
+      --white: #ffffff;
+      --text: #1e1e1e;
+      --muted: #6a6a6a;
+      --border: #e4ddd0;
+      --sidebar-w: 220px;
+      --nav-h: 56px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ── TOP NAVBAR ── */
+    .topnav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: var(--nav-h);
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 1.5rem;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    }
+
+    .topnav-brand {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--white);
+      white-space: nowrap;
+    }
+
+    .topnav-brand span { color: var(--gold); }
+
+    .topnav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+    }
+
+    .topnav-links a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.75rem;
+      border-radius: 6px;
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+
+    .topnav-links a:hover,
+    .topnav-links a.active { color: var(--gold); background: rgba(201,168,76,0.12); }
+
+    .topnav-links .btn-cv {
+      background: var(--gold);
+      color: var(--navy) !important;
+      font-weight: 600;
+      margin-left: 0.5rem;
+      display: flex; align-items: center; gap: 0.35rem;
+    }
+
+    .topnav-links .btn-cv:hover { background: #d4b45a; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block; width: 22px; height: 2px;
+      background: var(--white); border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* Mobile nav dropdown */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: var(--nav-h); left: 0; right: 0;
+      background: var(--navy2);
+      z-index: 999;
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block;
+      color: rgba(255,255,255,0.8);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      letter-spacing: 0.05em;
+    }
+
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-menu a:hover { color: var(--gold); }
+
+    /* ── LAYOUT ── */
+    .layout {
+      display: flex;
+      margin-top: var(--nav-h);
+      min-height: calc(100vh - var(--nav-h));
+    }
+
+    /* ── SIDEBAR ── */
+    .sidebar {
+      width: var(--sidebar-w);
+      flex-shrink: 0;
+      position: sticky;
+      top: var(--nav-h);
+      height: calc(100vh - var(--nav-h));
+      overflow-y: auto;
+      background: var(--white);
+      border-right: 1px solid var(--border);
+      padding: 2rem 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sidebar-section {
+      padding: 0 1.2rem;
+      margin-bottom: 1.8rem;
+    }
+
+    .sidebar-title {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      padding: 0 0.4rem;
+    }
+
+    .sidebar-link {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.5rem 0.75rem;
+      border-radius: 7px;
+      text-decoration: none;
+      color: #444;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: all 0.18s;
+      cursor: pointer;
+      margin-bottom: 0.1rem;
+    }
+
+    .sidebar-link .icon {
+      font-size: 0.95rem;
+      width: 20px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .sidebar-link:hover { background: var(--gold-light); color: var(--navy); }
+    .sidebar-link.active { background: var(--navy); color: var(--white); }
+    .sidebar-link.active .icon { filter: brightness(2); }
+
+    .sidebar-divider {
+      height: 1px;
+      background: var(--border);
+      margin: 0 1.2rem 1.8rem;
+    }
+
+    .sidebar-download {
+      margin: auto 1.2rem 1.5rem;
+      background: var(--navy);
+      color: var(--white);
+      text-decoration: none;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.2s;
+    }
+
+    .sidebar-download:hover { background: var(--navy2); }
+
+    /* ── MAIN CONTENT ── */
+    .main {
+      flex: 1;
+      min-width: 0;
+      padding: 0;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 4rem 3rem 3.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 80% 40%, rgba(201,168,76,0.13) 0%, transparent 65%);
+    }
+
+    .hero-inner { position: relative; z-index: 1; max-width: 680px; }
+
+    .monogram {
+      width: 68px; height: 68px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--navy);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      font-weight: 700;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    .hero .subtitle {
+      color: var(--gold);
+      font-size: 0.85rem;
+      letter-spacing: 0.17em;
+      text-transform: uppercase;
+      margin-top: 0.5rem;
+      animation: fadeUp 0.6s 0.1s ease both;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+      animation: fadeUp 0.6s 0.2s ease both;
+    }
+
+    .badge-pill {
+      background: rgba(201,168,76,0.15);
+      border: 1px solid rgba(201,168,76,0.3);
+      color: var(--gold);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      padding: 0.22rem 0.7rem;
+      border-radius: 99px;
+    }
+
+    .hero-contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      margin-top: 1.6rem;
+      animation: fadeUp 0.6s 0.3s ease both;
+    }
+
+    .hero-contacts a {
+      color: rgba(255,255,255,0.7);
+      text-decoration: none;
+      font-size: 0.83rem;
+      transition: color 0.2s;
+    }
+
+    .hero-contacts a:hover { color: var(--gold); }
+
+    /* ── SECTIONS ── */
+    .content-section {
+      padding: 3rem 3rem 2rem;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: calc(var(--nav-h) + 1rem);
+    }
+
+    .section-label {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 1.3rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* HIGHLIGHTS */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.9rem;
+      margin-top: 1.4rem;
+    }
+
+    .highlight-card {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+      text-align: center;
+    }
+
+    .highlight-card .stat {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--gold);
+      display: block;
+    }
+
+    .highlight-card .stat-label {
+      font-size: 0.76rem;
+      color: rgba(255,255,255,0.65);
+      margin-top: 0.15rem;
+    }
+
+    /* EXPERIENCE */
+    .exp-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 1.3rem 1.5rem;
+      margin-bottom: 1.1rem;
+      transition: box-shadow 0.2s;
+    }
+
+    .exp-item:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.07); }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+    }
+
+    .exp-role { font-weight: 600; font-size: 0.98rem; color: var(--navy); }
+    .exp-period { font-size: 0.78rem; color: var(--gold); font-weight: 500; letter-spacing: 0.05em; }
+    .exp-company { font-size: 0.86rem; color: var(--muted); margin: 0.15rem 0 0.8rem; }
+
+    .exp-subsection {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      font-weight: 600;
+      margin: 0.75rem 0 0.35rem;
+    }
+
+    .exp-item ul { padding-left: 1.1rem; font-size: 0.87rem; color: #3a3a3a; }
+    .exp-item ul li { margin-bottom: 0.32rem; }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 0.9rem;
+    }
+
+    .skill-group {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.1rem;
+    }
+
+    .skill-group h4 {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 0.65rem;
+    }
+
+    .skill-group ul { list-style: none; font-size: 0.86rem; color: #333; }
+    .skill-group ul li { padding: 0.2rem 0; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 0.45rem; }
+    .skill-group ul li:last-child { border-bottom: none; }
+    .skill-group ul li::before { content: '▸'; color: var(--gold); font-size: 0.58rem; flex-shrink: 0; }
+
+    /* EDUCATION / CERTS */
+    .edu-item {
+      display: flex;
+      gap: 1.1rem;
+      padding: 1.1rem 1.3rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 0.85rem;
+      transition: box-shadow 0.2s;
+    }
+
+    .edu-item:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.06); }
+
+    .edu-icon {
+      width: 40px; height: 40px;
+      background: var(--gold-light);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+
+    .edu-degree { font-weight: 600; font-size: 0.93rem; color: var(--navy); }
+    .edu-school { font-size: 0.84rem; color: var(--muted); margin-top: 0.1rem; }
+    .edu-year { font-size: 0.78rem; color: var(--gold); font-weight: 500; margin-top: 0.22rem; }
+
+    /* PROJECTS / ARTICLES */
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+
+    .article-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.3rem 1.4rem;
+      transition: box-shadow 0.2s, transform 0.2s;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .article-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.09); transform: translateY(-2px); }
+
+    .article-tag {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      color: var(--gold);
+      background: var(--gold-light);
+      border-radius: 4px;
+      padding: 0.15rem 0.55rem;
+      display: inline-block;
+      margin-bottom: 0.7rem;
+    }
+
+    .article-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.4;
+      margin-bottom: 0.5rem;
+    }
+
+    .article-desc { font-size: 0.84rem; color: var(--muted); line-height: 1.6; }
+    .article-meta { font-size: 0.75rem; color: #aaa; margin-top: 0.8rem; }
+
+    .articles-placeholder {
+      background: var(--white);
+      border: 2px dashed var(--border);
+      border-radius: 10px;
+      padding: 2.5rem;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    .articles-placeholder p { font-size: 0.9rem; margin-top: 0.4rem; }
+
+    /* CONTACT FORM */
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+
+    .form-group label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      font-family: 'Jost', sans-serif;
+      font-size: 0.88rem;
+      padding: 0.65rem 0.9rem;
+      border: 1.5px solid var(--border);
+      border-radius: 7px;
+      background: var(--white);
+      color: var(--text);
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201,168,76,0.12);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    .btn-send {
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Jost', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.8rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: background 0.2s;
+      letter-spacing: 0.04em;
+    }
+
+    .btn-send:hover { background: var(--navy2); }
+
+    .contact-info { display: flex; flex-direction: column; gap: 0.8rem; }
+
+    .contact-info-card {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .contact-info-card:hover { background: var(--navy2); }
+
+    .contact-info-card .ci-icon {
+      width: 34px; height: 34px;
+      background: rgba(201,168,76,0.2);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; flex-shrink: 0;
+    }
+
+    .ci-label { font-size: 0.68rem; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; }
+    .ci-value { font-size: 0.85rem; color: var(--white); margin-top: 0.08rem; }
+
+    .form-success {
+      display: none;
+      background: #eef7f2;
+      border: 1px solid #a8d5bc;
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      color: #2a7d4f;
+      font-size: 0.9rem;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .sidebar { display: none; }
+      .topnav-links { display: none; }
+      .hamburger { display: flex; }
+      .content-section { padding: 2.5rem 1.5rem 2rem; }
+      .hero { padding: 3rem 1.5rem 2.5rem; }
+      .contact-layout { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .form-row { grid-template-columns: 1fr; }
+      .highlights { grid-template-columns: 1fr 1fr; }
+      .exp-top { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP NAVBAR -->
+  <nav class="topnav">
+    <div class="topnav-brand">Clement <span>Omondi</span></div>
+    <ul class="topnav-links">
+      <li><a href="#profile" class="active">Profile</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#articles">Articles</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#" class="btn-cv" onclick="showCVModal(event)">🔒 Download CV</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#profile" onclick="closeMenu()">👤 Profile</a>
+    <a href="#experience" onclick="closeMenu()">💼 Experience</a>
+    <a href="#skills" onclick="closeMenu()">⚡ Skills</a>
+    <a href="#education" onclick="closeMenu()">🎓 Education</a>
+    <a href="#articles" onclick="closeMenu()">📝 Articles</a>
+    <a href="#contact" onclick="closeMenu()">✉ Contact</a>
+    <a href="#" onclick="showCVModal(event)">🔒 Download CV</a>
+  </div>
+
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <div class="sidebar-title">Navigation</div>
+        <a href="#profile" class="sidebar-link active" data-section="profile">
+          <span class="icon">👤</span> Profile
+        </a>
+        <a href="#experience" class="sidebar-link" data-section="experience">
+          <span class="icon">💼</span> Experience
+        </a>
+        <a href="#skills" class="sidebar-link" data-section="skills">
+          <span class="icon">⚡</span> Skills
+        </a>
+        <a href="#education" class="sidebar-link" data-section="education">
+          <span class="icon">🎓</span> Education
+        </a>
+        <a href="#articles" class="sidebar-link" data-section="articles">
+          <span class="icon">📝</span> Articles
+        </a>
+        <a href="#contact" class="sidebar-link" data-section="contact">
+          <span class="icon">✉</span> Contact
+        </a>
+      </div>
+
+      <div class="sidebar-divider"></div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-title">Quick Facts</div>
+        <a class="sidebar-link" href="mailto:clement.o.omondi@gmail.com">
+          <span class="icon">📧</span> Email Me
+        </a>
+        <a class="sidebar-link" href="tel:+254701326976">
+          <span class="icon">📞</span> Call Me
+        </a>
+        <a class="sidebar-link" href="http://www.linkedin.com/in/clement-omondi-b3a1b86b" target="_blank">
+          <span class="icon">in</span> LinkedIn
+        </a>
+      </div>
+
+      <a class="sidebar-download" href="#" onclick="showCVModal(event)">
+        🔒 Download CV
+      </a>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <!-- HERO / PROFILE -->
+      <section id="profile">
+        <div class="hero">
+          <div class="hero-inner">
+            <div class="monogram">CO</div>
+            <h1>Clement Omondi Otieno</h1>
+            <p class="subtitle">Trade Finance Officer &nbsp;·&nbsp; B.Sc. Economics &nbsp;·&nbsp; CFA Level I</p>
+            <div class="badges">
+              <span class="badge-pill">4+ Years Experience</span>
+              <span class="badge-pill">UCP 600 &amp; URDG 758</span>
+              <span class="badge-pill">SWIFT Payments</span>
+              <span class="badge-pill">AML/CFT Compliance</span>
+              <span class="badge-pill">ISO 20022</span>
+            </div>
+            <div class="hero-contacts">
+              <a href="mailto:clement.o.omondi@gmail.com">✉ clement.o.omondi@gmail.com</a>
+              <a href="tel:+254701326976">✆ +254 701 326 976</a>
+              <a href="#">📍 Nairobi, Kenya</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-section">
+          <h2 class="section-label">Professional Summary</h2>
+          <p style="font-size:1rem; color:#333; line-height:1.85;">
+            Results-driven Trade Finance professional with 4+ years of experience in trade finance operations
+            and client relationship management within the banking sector. Specialises in end-to-end processing
+            of Letters of Credit, Bank Guarantees, Bid Bonds, and Collections in compliance with ICC rules
+            (UCP 600, URDG 758), AML/CFT regulations, and internal bank policies. Demonstrated track record
+            of 100% accuracy in transaction processing, consistently achieving green audit ratings, and driving
+            process improvements including ISO 20022 migration readiness.
+          </p>
+          <div class="highlights">
+            <div class="highlight-card">
+              <span class="stat">100%</span>
+              <span class="stat-label">Transaction Accuracy</span>
+            </div>
+            <div class="highlight-card">
+              <span class="stat">4+</span>
+              <span class="stat-label">Years in Trade Finance</span>
+            </div>
+            <div class="highlight-card">
+              <span class="stat">🟢</span>
+              <span class="stat-label">Green Audit Ratings</span>
+            </div>
+            <div class="highlight-card">
+              <span class="stat">ISO</span>
+              <span class="stat-label">20022 Migration Lead</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <div class="content-section" id="experience">
+        <h2 class="section-label">Experience</h2>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <span class="exp-role">Trade Finance Officer</span>
+            <span class="exp-period">June 2021 – Present</span>
+          </div>
+          <div class="exp-company">Premier Bank Kenya Limited · Nairobi, Kenya</div>
+          <div class="exp-subsection">Key Achievements</div>
+          <ul>
+            <li>Led ISO 20022 migration readiness, coordinating UATs with the Central Bank of Kenya (CBK) to ensure full regulatory compliance.</li>
+            <li>Achieved 100% accuracy in SWIFT payment processing by optimising transaction workflows, improving speed and reducing errors.</li>
+            <li>Consistently attained green audit ratings through rigorous compliance and documentation control.</li>
+          </ul>
+          <div class="exp-subsection">Responsibilities</div>
+          <ul>
+            <li>Execute end-to-end processing of LCs, Bank Guarantees, and Bid Bonds per UCP 600, URDG 758, and internal policies.</li>
+            <li>Review branch and client instructions for completeness, accuracy, and compliance prior to processing SWIFT messages.</li>
+            <li>Identify, document, and escalate operational, compliance, and documentation risks to the Compliance department.</li>
+            <li>Apply AML/CFT, KYC, and sanctions screening requirements across all trade and payment transactions.</li>
+            <li>Book and recover trade-related fees and commissions with full audit trail maintenance.</li>
+            <li>Prepare periodic trade finance reports for regulatory submission to the CBK and internal management.</li>
+            <li>Manage client queries, providing expert guidance on trade documentation and transaction status.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <span class="exp-role">Teller / Customer Service Representative</span>
+            <span class="exp-period">April 2019 – May 2021</span>
+          </div>
+          <div class="exp-company">Premier Bank Kenya Limited · Nairobi, Kenya</div>
+          <div class="exp-subsection">Key Achievements</div>
+          <ul>
+            <li>Maintained 100% accuracy in daily transactions and reconciliations, reducing branch discrepancies.</li>
+            <li>Enhanced client retention through effective queue management and timely query resolution.</li>
+          </ul>
+          <div class="exp-subsection">Responsibilities</div>
+          <ul>
+            <li>Processed high volumes of banking transactions while delivering exceptional customer service.</li>
+            <li>Ensured strict adherence to KYC requirements and bank policies across all client interactions.</li>
+            <li>Maximised branch income through service charge recovery and cross-selling of banking products.</li>
+            <li>Performed end-of-day cash balancing and repatriation with zero discrepancies.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-top">
+            <span class="exp-role">Finance Intern</span>
+            <span class="exp-period">Oct 2018 – Feb 2019</span>
+          </div>
+          <div class="exp-company">UAP Old Mutual Group · Upper Hill, Nairobi</div>
+          <div class="exp-subsection">Key Achievements</div>
+          <ul>
+            <li>Enhanced accuracy in general ledger reconciliations, contributing to timely financial reporting and streamlining the reinsurance claims recovery process.</li>
+          </ul>
+          <div class="exp-subsection">Responsibilities</div>
+          <ul>
+            <li>Assisted in allocation and settlement of reinsurance claims recoveries spanning six years.</li>
+            <li>Extracted financial data from Microsoft AX Dynamics and prepared reconciliations.</li>
+            <li>Performed variance analysis for depreciation and other technical accounting items.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- SKILLS -->
+      <div class="content-section" id="skills">
+        <h2 class="section-label">Core Competencies</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h4>Trade Finance</h4>
+            <ul>
+              <li>Letters of Credit (LC)</li>
+              <li>Bank Guarantees &amp; Bid Bonds</li>
+              <li>Documentary Collections</li>
+              <li>UCP 600 &amp; URDG 758</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4>Compliance &amp; Risk</h4>
+            <ul>
+              <li>AML/CFT &amp; KYC</li>
+              <li>Sanctions Screening</li>
+              <li>Risk Escalation</li>
+              <li>Regulatory Reporting (CBK)</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4>Tools &amp; Technology</h4>
+            <ul>
+              <li>SWIFT Messaging &amp; Payments</li>
+              <li>ISO 20022</li>
+              <li>Microsoft AX Dynamics</li>
+              <li>Microsoft Excel</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4>Professional Skills</h4>
+            <ul>
+              <li>Client Relationship Management</li>
+              <li>Process Improvement</li>
+              <li>UAT Testing</li>
+              <li>Data &amp; Financial Analysis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="content-section" id="education">
+        <h2 class="section-label">Education &amp; Certifications</h2>
+
+        <div class="edu-item">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <div class="edu-degree">Bachelor of Science in Economics</div>
+            <div class="edu-school">Jomo Kenyatta University of Agriculture and Technology · Second Class Honors, Upper Division</div>
+            <div class="edu-year">May 2013 – November 2016</div>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-icon">📊</div>
+          <div>
+            <div class="edu-degree">Chartered Financial Analyst (CFA) – Level I</div>
+            <div class="edu-school">CFA Institute</div>
+            <div class="edu-year">August 2018</div>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-icon">📋</div>
+          <div>
+            <div class="edu-degree">Certified Associate in Project Management (CAPM)</div>
+            <div class="edu-school">Computer Pride College</div>
+            <div class="edu-year">August 2015</div>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-icon">📜</div>
+          <div>
+            <div class="edu-degree">Monitoring and Evaluation Certificate</div>
+            <div class="edu-school">Jomo Kenyatta University Enterprises</div>
+            <div class="edu-year">June 2016</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ARTICLES / PROJECTS -->
+      <div class="content-section" id="articles">
+        <h2 class="section-label">Articles &amp; Projects</h2>
+
+        <div class="articles-grid">
+
+          <a class="article-card" href="https://www.linkedin.com/posts/clement-omondi-b3a1b86b_payments-iso20022-crossborderpayments-activity-7424647915551264769-RTFT" target="_blank" rel="noopener">
+            <span class="article-tag">Payments &amp; ISO 20022</span>
+            <div class="article-title">The Future of Cross-Border Payments &amp; ISO 20022</div>
+            <div class="article-desc">Insights on how the global shift to ISO 20022 messaging standards is transforming cross-border payments — and what it means for banks and their clients.</div>
+            <div class="article-meta">🔗 View on LinkedIn &nbsp;↗</div>
+          </a>
+
+          <a class="article-card" href="https://www.linkedin.com/posts/clement-omondi-b3a1b86b_bankingonkenya-kba-taxrevenue-ugcPost-7400003365729992706-08X4" target="_blank" rel="noopener">
+            <span class="article-tag">Banking in Kenya</span>
+            <div class="article-title">Banking on Kenya: Tax Revenue &amp; the Role of the KBA</div>
+            <div class="article-desc">A look at the Kenyan banking sector's contribution to national tax revenue and the Kenya Bankers Association's role in shaping the financial services landscape.</div>
+            <div class="article-meta">🔗 View on LinkedIn &nbsp;↗</div>
+          </a>
+
+          <a class="article-card" href="https://www.linkedin.com/posts/clement-omondi-b3a1b86b_insurance-fintech-share-7389490624313458690-mam9" target="_blank" rel="noopener">
+            <span class="article-tag">Insurance &amp; Fintech</span>
+            <div class="article-title">Where Insurance Meets Fintech: Emerging Trends</div>
+            <div class="article-desc">Exploring the intersection of insurance and financial technology, and what the growing insurtech wave means for consumers and institutions across Africa.</div>
+            <div class="article-meta">🔗 View on LinkedIn &nbsp;↗</div>
+          </a>
+
+          <a class="article-card" href="https://www.linkedin.com/posts/clement-omondi-b3a1b86b_non-performing-loans-have-surged-to-171-ugcPost-7373111802806743040-3Xb4" target="_blank" rel="noopener">
+            <span class="article-tag">Credit Risk</span>
+            <div class="article-title">Non-Performing Loans Surge to 17.1% — What's Driving the Rise?</div>
+            <div class="article-desc">An analysis of the sharp rise in non-performing loans in Kenya's banking sector, exploring the underlying causes and implications for credit risk management.</div>
+            <div class="article-meta">🔗 View on LinkedIn &nbsp;↗</div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="content-section" id="contact">
+        <h2 class="section-label">Get in Touch</h2>
+        <div class="contact-layout">
+
+          <div>
+            <div class="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Your Name</label>
+                  <input type="text" placeholder="Jane Mwangi" id="fname">
+                </div>
+                <div class="form-group">
+                  <label>Email Address</label>
+                  <input type="email" placeholder="jane@example.com" id="femail">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Subject</label>
+                <select id="fsubject">
+                  <option value="">Select a topic…</option>
+                  <option>Job Opportunity</option>
+                  <option>Collaboration</option>
+                  <option>Trade Finance Enquiry</option>
+                  <option>General Message</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Message</label>
+                <textarea placeholder="Write your message here…" id="fmessage"></textarea>
+              </div>
+              <button class="btn-send" onclick="handleSend()">
+                ✉ Send Message
+              </button>
+              <div class="form-success" id="formSuccess">
+                ✅ Message sent! Clement will get back to you soon.
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info">
+            <a class="contact-info-card" href="mailto:clement.o.omondi@gmail.com">
+              <div class="ci-icon">✉</div>
+              <div>
+                <div class="ci-label">Email</div>
+                <div class="ci-value">clement.o.omondi@gmail.com</div>
+              </div>
+            </a>
+            <a class="contact-info-card" href="tel:+254701326976">
+              <div class="ci-icon">✆</div>
+              <div>
+                <div class="ci-label">Phone</div>
+                <div class="ci-value">+254 701 326 976</div>
+              </div>
+            </a>
+            <a class="contact-info-card" href="http://www.linkedin.com/in/clement-omondi-b3a1b86b" target="_blank">
+              <div class="ci-icon">in</div>
+              <div>
+                <div class="ci-label">LinkedIn</div>
+                <div class="ci-value">linkedin.com/in/clement-omondi</div>
+              </div>
+            </a>
+            <a class="contact-info-card" href="#">
+              <div class="ci-icon">📍</div>
+              <div>
+                <div class="ci-label">Location</div>
+                <div class="ci-value">Nairobi, Kenya</div>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    // ── Mobile menu ──
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+    function closeMenu() {
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+
+    // ── Active sidebar & nav link on scroll ──
+    const sections = document.querySelectorAll('[id]');
+    const sidebarLinks = document.querySelectorAll('.sidebar-link[data-section]');
+    const navLinks = document.querySelectorAll('.topnav-links a:not(.btn-cv)');
+
+    function setActive(id) {
+      sidebarLinks.forEach(l => l.classList.toggle('active', l.dataset.section === id));
+      navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) setActive(e.target.id); });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+
+    sections.forEach(s => observer.observe(s));
+
+    // ── Contact form ──
+    async function handleSend() {
+      const name = document.getElementById('fname').value.trim();
+      const email = document.getElementById('femail').value.trim();
+      const subject = document.getElementById('fsubject').value;
+      const msg = document.getElementById('fmessage').value.trim();
+
+      if (!name || !email || !msg) {
+        alert('Please fill in your name, email, and message.');
+        return;
+      }
+
+      const btn = document.querySelector('.btn-send');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      try {
+        const res = await fetch('https://formspree.io/f/xreypwzk', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ name, email, subject, message: msg })
+        });
+
+        if (res.ok) {
+          const success = document.getElementById('formSuccess');
+          success.style.display = 'block';
+          document.getElementById('fname').value = '';
+          document.getElementById('femail').value = '';
+          document.getElementById('fsubject').value = '';
+          document.getElementById('fmessage').value = '';
+          setTimeout(() => { success.style.display = 'none'; }, 6000);
+        } else {
+          alert('Something went wrong. Please try again or email directly.');
+        }
+      } catch (err) {
+        alert('Could not send message. Please check your connection and try again.');
+      } finally {
+        btn.innerHTML = '✉ Send Message';
+        btn.disabled = false;
+      }
+    }
+
+    // ── CV Modal ──
+    function showCVModal(e) {
+      e.preventDefault();
+      const modal = document.getElementById('cvModal');
+      modal.style.display = 'flex';
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+    function closeCVModal() {
+      document.getElementById('cvModal').style.display = 'none';
+    }
+    document.getElementById('cvModal').addEventListener('click', function(e) {
+      if (e.target === this) closeCVModal();
+    });
+
+  </script>
+
+  <!-- CV REQUEST MODAL -->
+  <div id="cvModal" style="
+    display:none; position:fixed; inset:0; z-index:2000;
+    background:rgba(15,31,56,0.7); backdrop-filter:blur(4px);
+    align-items:center; justify-content:center;
+  ">
+    <div style="
+      background:#fff; border-radius:14px; padding:2.5rem 2rem;
+      max-width:400px; width:90%; text-align:center;
+      box-shadow:0 20px 60px rgba(0,0,0,0.25);
+      animation: fadeUp 0.3s ease both;
+    ">
+      <div style="font-size:2.2rem; margin-bottom:0.8rem;">🔒</div>
+      <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.4rem; color:#0f1f38; margin-bottom:0.6rem;">
+        CV Available on Request
+      </h3>
+      <p style="font-size:0.88rem; color:#6a6a6a; line-height:1.65; margin-bottom:1.5rem;">
+        To receive a copy of Clement's full CV, please get in touch directly via email or the contact form below.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:0.7rem;">
+        <a href="mailto:clement.o.omondi@gmail.com?subject=CV Request&body=Hi Clement, I'd like to request a copy of your CV." style="
+          background:#0f1f38; color:#fff; text-decoration:none;
+          padding:0.75rem 1rem; border-radius:8px; font-size:0.88rem; font-weight:600;
+          display:block; transition:background 0.2s;
+        ">✉ Request via Email</a>
+        <a href="#contact" onclick="closeCVModal()" style="
+          background:#f5ead4; color:#0f1f38; text-decoration:none;
+          padding:0.75rem 1rem; border-radius:8px; font-size:0.88rem; font-weight:600;
+          display:block;
+        ">📋 Use Contact Form</a>
+        <button onclick="closeCVModal()" style="
+          background:none; border:none; color:#aaa; font-size:0.82rem;
+          cursor:pointer; margin-top:0.3rem; font-family:'Jost',sans-serif;
+        ">✕ Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer style="background:var(--navy);color:rgba(255,255,255,0.45);text-align:center;padding:1.5rem;font-size:0.78rem;letter-spacing:0.05em;">
+    © 2025 Clement Omondi Otieno &nbsp;·&nbsp; Nairobi, Kenya &nbsp;·&nbsp;
+    <a href="http://www.linkedin.com/in/clement-omondi-b3a1b86b" target="_blank" style="color:var(--gold);text-decoration:none;">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:clement.o.omondi@gmail.com" style="color:var(--gold);text-decoration:none;">clement.o.omondi@gmail.com</a>
+  </footer>
+
+</body>
+</html>
